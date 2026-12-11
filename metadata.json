@@ -1,0 +1,6 @@
+{
+  "name": "FitTrack",
+  "description": "Cross-platform fitness, nutrition, hydration, sleep, body metrics, and AI coaching tracker powered by Gemini and Cloud Firestore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
